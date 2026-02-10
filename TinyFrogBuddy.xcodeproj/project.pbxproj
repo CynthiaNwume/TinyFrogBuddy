@@ -1,0 +1,788 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		20F73E2C2F3BC1A9005AB79E /* TinyFrogBuddy Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 20F73E2B2F3BC1A9005AB79E /* TinyFrogBuddy Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		20F73E162F3BC1A9005AB79E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20F73DF02F3BC1A7005AB79E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 20F73DF72F3BC1A7005AB79E;
+			remoteInfo = TinyFrogBuddy;
+		};
+		20F73E202F3BC1A9005AB79E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20F73DF02F3BC1A7005AB79E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 20F73DF72F3BC1A7005AB79E;
+			remoteInfo = TinyFrogBuddy;
+		};
+		20F73E2D2F3BC1A9005AB79E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 20F73DF02F3BC1A7005AB79E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 20F73E2A2F3BC1A9005AB79E;
+			remoteInfo = "TinyFrogBuddy Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		20F73E4A2F3BC1A9005AB79E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				20F73E2C2F3BC1A9005AB79E /* TinyFrogBuddy Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		20F73DF82F3BC1A7005AB79E /* TinyFrogBuddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TinyFrogBuddy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		20F73E152F3BC1A9005AB79E /* TinyFrogBuddyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TinyFrogBuddyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		20F73E1F2F3BC1A9005AB79E /* TinyFrogBuddyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TinyFrogBuddyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		20F73E2B2F3BC1A9005AB79E /* TinyFrogBuddy Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "TinyFrogBuddy Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		20F73E452F3BC1A9005AB79E /* Exceptions for "TinyFrogBuddy" folder in "TinyFrogBuddy" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 20F73DF72F3BC1A7005AB79E /* TinyFrogBuddy */;
+		};
+		20F73E492F3BC1A9005AB79E /* Exceptions for "TinyFrogBuddy Extension" folder in "TinyFrogBuddy Extension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 20F73E2A2F3BC1A9005AB79E /* TinyFrogBuddy Extension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		20F73DFA2F3BC1A7005AB79E /* TinyFrogBuddy */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				20F73E452F3BC1A9005AB79E /* Exceptions for "TinyFrogBuddy" folder in "TinyFrogBuddy" target */,
+			);
+			path = TinyFrogBuddy;
+			sourceTree = "<group>";
+		};
+		20F73E182F3BC1A9005AB79E /* TinyFrogBuddyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TinyFrogBuddyTests;
+			sourceTree = "<group>";
+		};
+		20F73E222F3BC1A9005AB79E /* TinyFrogBuddyUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TinyFrogBuddyUITests;
+			sourceTree = "<group>";
+		};
+		20F73E2F2F3BC1A9005AB79E /* TinyFrogBuddy Extension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				20F73E492F3BC1A9005AB79E /* Exceptions for "TinyFrogBuddy Extension" folder in "TinyFrogBuddy Extension" target */,
+			);
+			explicitFolders = (
+				Resources/_locales,
+				Resources/images,
+			);
+			path = "TinyFrogBuddy Extension";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		20F73DF52F3BC1A7005AB79E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20F73E122F3BC1A9005AB79E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20F73E1C2F3BC1A9005AB79E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20F73E282F3BC1A9005AB79E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		20F73DEF2F3BC1A7005AB79E = {
+			isa = PBXGroup;
+			children = (
+				20F73DFA2F3BC1A7005AB79E /* TinyFrogBuddy */,
+				20F73E182F3BC1A9005AB79E /* TinyFrogBuddyTests */,
+				20F73E222F3BC1A9005AB79E /* TinyFrogBuddyUITests */,
+				20F73E2F2F3BC1A9005AB79E /* TinyFrogBuddy Extension */,
+				20F73DF92F3BC1A7005AB79E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		20F73DF92F3BC1A7005AB79E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				20F73DF82F3BC1A7005AB79E /* TinyFrogBuddy.app */,
+				20F73E152F3BC1A9005AB79E /* TinyFrogBuddyTests.xctest */,
+				20F73E1F2F3BC1A9005AB79E /* TinyFrogBuddyUITests.xctest */,
+				20F73E2B2F3BC1A9005AB79E /* TinyFrogBuddy Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		20F73DF72F3BC1A7005AB79E /* TinyFrogBuddy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20F73E4B2F3BC1A9005AB79E /* Build configuration list for PBXNativeTarget "TinyFrogBuddy" */;
+			buildPhases = (
+				20F73DF42F3BC1A7005AB79E /* Sources */,
+				20F73DF52F3BC1A7005AB79E /* Frameworks */,
+				20F73DF62F3BC1A7005AB79E /* Resources */,
+				20F73E4A2F3BC1A9005AB79E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				20F73E2E2F3BC1A9005AB79E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				20F73DFA2F3BC1A7005AB79E /* TinyFrogBuddy */,
+			);
+			name = TinyFrogBuddy;
+			packageProductDependencies = (
+			);
+			productName = TinyFrogBuddy;
+			productReference = 20F73DF82F3BC1A7005AB79E /* TinyFrogBuddy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		20F73E142F3BC1A9005AB79E /* TinyFrogBuddyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20F73E502F3BC1A9005AB79E /* Build configuration list for PBXNativeTarget "TinyFrogBuddyTests" */;
+			buildPhases = (
+				20F73E112F3BC1A9005AB79E /* Sources */,
+				20F73E122F3BC1A9005AB79E /* Frameworks */,
+				20F73E132F3BC1A9005AB79E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				20F73E172F3BC1A9005AB79E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				20F73E182F3BC1A9005AB79E /* TinyFrogBuddyTests */,
+			);
+			name = TinyFrogBuddyTests;
+			packageProductDependencies = (
+			);
+			productName = TinyFrogBuddyTests;
+			productReference = 20F73E152F3BC1A9005AB79E /* TinyFrogBuddyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		20F73E1E2F3BC1A9005AB79E /* TinyFrogBuddyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20F73E532F3BC1A9005AB79E /* Build configuration list for PBXNativeTarget "TinyFrogBuddyUITests" */;
+			buildPhases = (
+				20F73E1B2F3BC1A9005AB79E /* Sources */,
+				20F73E1C2F3BC1A9005AB79E /* Frameworks */,
+				20F73E1D2F3BC1A9005AB79E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				20F73E212F3BC1A9005AB79E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				20F73E222F3BC1A9005AB79E /* TinyFrogBuddyUITests */,
+			);
+			name = TinyFrogBuddyUITests;
+			packageProductDependencies = (
+			);
+			productName = TinyFrogBuddyUITests;
+			productReference = 20F73E1F2F3BC1A9005AB79E /* TinyFrogBuddyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		20F73E2A2F3BC1A9005AB79E /* TinyFrogBuddy Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20F73E462F3BC1A9005AB79E /* Build configuration list for PBXNativeTarget "TinyFrogBuddy Extension" */;
+			buildPhases = (
+				20F73E272F3BC1A9005AB79E /* Sources */,
+				20F73E282F3BC1A9005AB79E /* Frameworks */,
+				20F73E292F3BC1A9005AB79E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				20F73E2F2F3BC1A9005AB79E /* TinyFrogBuddy Extension */,
+			);
+			name = "TinyFrogBuddy Extension";
+			packageProductDependencies = (
+			);
+			productName = "TinyFrogBuddy Extension";
+			productReference = 20F73E2B2F3BC1A9005AB79E /* TinyFrogBuddy Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		20F73DF02F3BC1A7005AB79E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					20F73DF72F3BC1A7005AB79E = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					20F73E142F3BC1A9005AB79E = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 20F73DF72F3BC1A7005AB79E;
+					};
+					20F73E1E2F3BC1A9005AB79E = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 20F73DF72F3BC1A7005AB79E;
+					};
+					20F73E2A2F3BC1A9005AB79E = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 20F73DF32F3BC1A7005AB79E /* Build configuration list for PBXProject "TinyFrogBuddy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 20F73DEF2F3BC1A7005AB79E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 20F73DF92F3BC1A7005AB79E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				20F73DF72F3BC1A7005AB79E /* TinyFrogBuddy */,
+				20F73E142F3BC1A9005AB79E /* TinyFrogBuddyTests */,
+				20F73E1E2F3BC1A9005AB79E /* TinyFrogBuddyUITests */,
+				20F73E2A2F3BC1A9005AB79E /* TinyFrogBuddy Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		20F73DF62F3BC1A7005AB79E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20F73E132F3BC1A9005AB79E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20F73E1D2F3BC1A9005AB79E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20F73E292F3BC1A9005AB79E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		20F73DF42F3BC1A7005AB79E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20F73E112F3BC1A9005AB79E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20F73E1B2F3BC1A9005AB79E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20F73E272F3BC1A9005AB79E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		20F73E172F3BC1A9005AB79E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 20F73DF72F3BC1A7005AB79E /* TinyFrogBuddy */;
+			targetProxy = 20F73E162F3BC1A9005AB79E /* PBXContainerItemProxy */;
+		};
+		20F73E212F3BC1A9005AB79E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 20F73DF72F3BC1A7005AB79E /* TinyFrogBuddy */;
+			targetProxy = 20F73E202F3BC1A9005AB79E /* PBXContainerItemProxy */;
+		};
+		20F73E2E2F3BC1A9005AB79E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 20F73E2A2F3BC1A9005AB79E /* TinyFrogBuddy Extension */;
+			targetProxy = 20F73E2D2F3BC1A9005AB79E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		20F73E472F3BC1A9005AB79E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HHWHWL892Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "TinyFrogBuddy Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "TinyFrogBuddy Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ekene.TinyFrogBuddy.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		20F73E482F3BC1A9005AB79E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HHWHWL892Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "TinyFrogBuddy Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "TinyFrogBuddy Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ekene.TinyFrogBuddy.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		20F73E4C2F3BC1A9005AB79E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HHWHWL892Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TinyFrogBuddy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TinyFrogBuddy;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ekene.TinyFrogBuddy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		20F73E4D2F3BC1A9005AB79E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HHWHWL892Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TinyFrogBuddy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TinyFrogBuddy;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ekene.TinyFrogBuddy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		20F73E4E2F3BC1A9005AB79E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = HHWHWL892Z;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		20F73E4F2F3BC1A9005AB79E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = HHWHWL892Z;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		20F73E512F3BC1A9005AB79E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HHWHWL892Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ekene.TinyFrogBuddyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TinyFrogBuddy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TinyFrogBuddy";
+			};
+			name = Debug;
+		};
+		20F73E522F3BC1A9005AB79E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HHWHWL892Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ekene.TinyFrogBuddyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TinyFrogBuddy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TinyFrogBuddy";
+			};
+			name = Release;
+		};
+		20F73E542F3BC1A9005AB79E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HHWHWL892Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ekene.TinyFrogBuddyUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TinyFrogBuddy;
+			};
+			name = Debug;
+		};
+		20F73E552F3BC1A9005AB79E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HHWHWL892Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ekene.TinyFrogBuddyUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TinyFrogBuddy;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		20F73DF32F3BC1A7005AB79E /* Build configuration list for PBXProject "TinyFrogBuddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20F73E4E2F3BC1A9005AB79E /* Debug */,
+				20F73E4F2F3BC1A9005AB79E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20F73E462F3BC1A9005AB79E /* Build configuration list for PBXNativeTarget "TinyFrogBuddy Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20F73E472F3BC1A9005AB79E /* Debug */,
+				20F73E482F3BC1A9005AB79E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20F73E4B2F3BC1A9005AB79E /* Build configuration list for PBXNativeTarget "TinyFrogBuddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20F73E4C2F3BC1A9005AB79E /* Debug */,
+				20F73E4D2F3BC1A9005AB79E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20F73E502F3BC1A9005AB79E /* Build configuration list for PBXNativeTarget "TinyFrogBuddyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20F73E512F3BC1A9005AB79E /* Debug */,
+				20F73E522F3BC1A9005AB79E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20F73E532F3BC1A9005AB79E /* Build configuration list for PBXNativeTarget "TinyFrogBuddyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20F73E542F3BC1A9005AB79E /* Debug */,
+				20F73E552F3BC1A9005AB79E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 20F73DF02F3BC1A7005AB79E /* Project object */;
+}
