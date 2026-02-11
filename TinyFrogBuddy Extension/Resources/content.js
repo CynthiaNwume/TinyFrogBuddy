@@ -1,99 +1,132 @@
-
 /**
- * TINY FROG BUDDY - CORE LOGIC
- * Features: Scroll detection, Mutation observation, Speech Bubble system,
- * Soft Glow effects, and Health Reminders.
+ * PROJECT: Tiny Frog Buddy (PIPPIN)
+ * Features: Time-awareness, Multi-category Brain, Mutation Observation, Health Reminders
+ * * NOTE: This script is wrapped in a block to prevent duplicate variable declarations
+ * when the extension is reloaded or the page is refreshed.
  */
 
 {
     // ==========================================
-    // 1. ASSET & STATE CONFIGURATION
+    // 1. CONFIGURATION & ASSETS
     // ==========================================
     const idleUrl = browser.runtime.getURL("images/frog-idle.png");
     const alertUrl = browser.runtime.getURL("images/frog-alert.png");
 
-    // Preload the Alert image to prevent a "flicker" during the first scroll
+    // Preload the Alert image to ensure the swap is instantaneous
     const preloader = new Image();
     preloader.src = alertUrl;
 
-    // Track when the user started on this specific page
     let siteStartTime = Date.now();
     let wakeTimer;
 
     // ==========================================
     // 2. DOM ELEMENT CREATION
     // ==========================================
-    
-    // Main Container
     const frogContainer = document.createElement('div');
     frogContainer.id = 'frog-buddy-container';
     
-    // Speech Bubble Element
     const bubble = document.createElement('div');
     bubble.id = 'frog-speech-bubble';
     
-    // Frog Image Element
     const frogImg = document.createElement('img');
     frogImg.id = 'frog-image';
-    frogImg.src = idleUrl; // Set initial state to idle
+    frogImg.src = idleUrl;
 
-    // Assemble the components
     frogContainer.appendChild(bubble);
     frogContainer.appendChild(frogImg);
     document.body.appendChild(frogContainer);
 
     // ==========================================
-    // 3. THE SPEECH SYSTEM (BRAIN)
+    // 3. PIPPIN'S ENHANCED BRAIN (Word Banks)
     // ==========================================
 
     /**
-     * Shows a message in the bubble and handles the animation
-     * @param {string} text - The message the frog will say
+     * Triggers the speech bubble animation and text
+     * @param {string} text - The message to display
      */
     const speak = (text) => {
         bubble.innerText = text;
         bubble.classList.add('show');
         
-        // Hide the bubble after 5 seconds
+        // Let the bubble sit for 6 seconds so it's readable
         setTimeout(() => {
             bubble.classList.remove('show');
-        }, 5000);
+        }, 6000);
     };
 
-    // Lists of things the frog can say
     const affirmations = [
         "You're doing amazing, Ekene!",
         "Your code is looking sharp! ✨",
         "Keep going, you've got this!",
         "You're a CSS Queen! 👑",
-        "Beauty and Brains! 🎀"
+        "Beauty, brains, and great code. 🎀",
+        "Pippin is proud of you! 🐸",
+        "You're building something great today.",
+        "Don't forget: you're highly capable.",
+        "Your potential is infinite, Ekene.",
+        "Focus on one thing at a time. You're doing great!",
+        "Success looks good on you. 🎀",
+        "Your hard work is going to pay off."
     ];
 
     const healthReminders = [
         "Time for a water break! 💧",
         "Stand up and stretch, girl! 🌸",
-        "Look away from the screen for 20 seconds! 👀"
+        "Look away from the screen for 20 seconds! 👀",
+        "Fix your posture! Pippin is watching. 🧐",
+        "Take a deep breath. Inhale... Exhale...",
+        "Rest your eyes. The screen will be there when you get back.",
+        "Hydrate or diedrate! Just kidding, but go drink water. 💧"
+    ];
+
+    const idleThoughts = [
+        "Is it just me, or is this website a bit much? 🐸",
+        "I love the vibes of your MacBook Air. So cozy.",
+        "Just hanging out, watching you be a boss. 🎀",
+        "Ribbit! (That means 'nice work' in frog).",
+        "Should we go to a Ghibli-themed cafe later? ☕",
+        "I like your style today. Very elegant. ✨"
     ];
 
     // ==========================================
-    // 4. INTERACTION & ANIMATION LOGIC
+    // 4. TIME-AWARE LOGIC
+    // ==========================================
+    
+    /**
+     * Determines the greeting based on the current hour of the day
+     * @returns {string} - A time-specific greeting
+     */
+    const checkTimeAndGreet = () => {
+        const hour = new Date().getHours();
+        
+        if (hour >= 5 && hour < 11) {
+            return "Good morning, Ekene! Did you have breakfast yet? 🍳";
+        } else if (hour >= 11 && hour < 14) {
+            return "It's lunch time! Don't work through your meal. 🥗";
+        } else if (hour >= 14 && hour < 17) {
+            return "Afternoon slump? Grab a tea and keep pushing! 🍵";
+        } else if (hour >= 17 && hour < 20) {
+            return "Evening is here! Time to think about dinner. 🍝";
+        } else if (hour >= 20 || hour < 5) {
+            return "Working late? Don't forget to sleep soon! 🌙";
+        }
+        return "Hi Ekene! Pippin is here.";
+    };
+
+    // ==========================================
+    // 5. INTERACTION & MUTATION LOGIC
     // ==========================================
 
     /**
-     * Wakes the frog up, adds the pink glow, and handles the reset timer
+     * Handles the transition between Idle and Alert states
      */
     const wakeFrog = () => {
-        // Change image and add the 'Soft Glow' CSS class
         frogImg.src = alertUrl;
         frogImg.classList.add('frog-glow');
-        
-        // Apply the 'wake up' bounce animation
         frogContainer.style.transform = "scale(1.2) translateY(-10px)";
 
-        // Clear any existing timer so the frog doesn't "sleep" mid-scroll
         window.clearTimeout(wakeTimer);
-
-        // Set a timer to return the frog to the idle state after 400ms
+        
         wakeTimer = setTimeout(() => {
             frogImg.src = idleUrl;
             frogImg.classList.remove('frog-glow');
@@ -101,52 +134,48 @@
         }, 400);
     };
 
-    // ==========================================
-    // 5. EVENT LISTENERS & OBSERVERS
-    // ==========================================
-
-    // Listen for standard scrolling (Capture phase 'true' for complex apps)
+    // Listen for scrolling anywhere on the page (Capture phase)
     document.addEventListener('scroll', wakeFrog, true);
 
-    // Observe changes in the page (Crucial for Google Docs, ChatGPT, and Gemini)
+    // Watch for dynamic page changes (for SPAs like ChatGPT/Gemini)
     const observer = new MutationObserver((mutations) => {
-        // Only wake up if significant changes happen (prevents over-activity)
-        if (mutations.length > 5) {
+        if (mutations.length > 10) {
             wakeFrog();
         }
     });
 
-    // Start watching the body for added/removed elements (like chat messages)
     observer.observe(document.body, {
         childList: true,
         subtree: true
     });
 
     // ==========================================
-    // 6. TIMERS & AUTOMATION
+    // 6. AUTOMATION & GREETINGS
     // ==========================================
 
-    // A. Greeting - Say hi 1 second after page load
+    // Initial greeting when a new page loads
     setTimeout(() => {
-        speak("Hi Ekene! Ready to be productive? 🐸");
-    }, 1000);
+        speak(checkTimeAndGreet());
+    }, 1500);
 
-    // B. 10-Minute Health & Affirmation Loop
+    // The 10-Minute Loop: Randomly picks a category to stay fresh
     setInterval(() => {
-        const combinedPool = [...affirmations, ...healthReminders];
-        const randomMessage = combinedPool[Math.floor(Math.random() * combinedPool.length)];
+        const categories = [affirmations, healthReminders, idleThoughts];
+        const selectedCategory = categories[Math.floor(Math.random() * categories.length)];
+        const randomMessage = selectedCategory[Math.floor(Math.random() * selectedCategory.length)];
         speak(randomMessage);
-    }, 600000); // 600,000ms = 10 Minutes
+    }, 600000);
 
-    // C. Long-Work Detection (Checks every minute)
+    // Specific Health/Work nudges based on session length
     setInterval(() => {
         let minutesActive = Math.floor((Date.now() - siteStartTime) / 60000);
         
-        // Gentle nudge if you've been on the same page for 30 minutes
         if (minutesActive === 30) {
-            speak("You've been working hard for 30 mins. Coffee break? ☕");
+            speak("You've been on this tab for 30 mins. Take a screen break! ☕");
+        } else if (minutesActive === 60) {
+            speak("One hour mark! Stand up and move your body. 🌸");
         }
     }, 60000);
 
-    console.log("🐸 Universal Frog Buddy with Brain v1.0 is active!");
+    console.log("🐸 Pippin (Frog Buddy) v1.1 is now active and watching over you!");
 }
