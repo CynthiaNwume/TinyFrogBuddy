@@ -70,6 +70,13 @@
 			);
 			target = 20F73E2A2F3BC1A9005AB79E /* TinyFrogBuddy Extension */;
 		};
+		20F73E572F3BD04E005AB79E /* Exceptions for "TinyFrogBuddy" folder in "TinyFrogBuddy Extension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+			);
+			target = 20F73E2A2F3BC1A9005AB79E /* TinyFrogBuddy Extension */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -77,6 +84,7 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				20F73E452F3BC1A9005AB79E /* Exceptions for "TinyFrogBuddy" folder in "TinyFrogBuddy" target */,
+				20F73E572F3BD04E005AB79E /* Exceptions for "TinyFrogBuddy" folder in "TinyFrogBuddy Extension" target */,
 			);
 			path = TinyFrogBuddy;
 			sourceTree = "<group>";

@@ -1,0 +1,63 @@
+#frog-buddy-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999999;
+    opacity: 0.7; /* Slightly see-through by default */
+    transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    filter: drop-shadow(0px 4px 10px rgba(0,0,0,0.1));}
+    pointer-events: all; /* Change this to 'all' so he can feel your mouse */
+
+#frog-buddy-container:hover {
+    opacity: 1.0; /* Becomes solid when you hover over him */
+}
+
+#frog-image {
+    width: 105px; /* Increased from 70px to 105px */
+    height: auto;
+    display: block;
+}
+
+/* The Speech Bubble */
+#frog-speech-bubble {
+    position: absolute;
+    bottom: 120px; /* Increased from 90px to 120px so it sits above the taller frog */
+    right: 10px;    /* Slightly centered over the frog */
+    
+    /* Elegant styling remains the same */
+    background: white;
+    border: 2px solid #ffb7d5;
+    border-radius: 15px;
+    padding: 10px 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    color: #555;
+    width: 160px; /* Slightly wider for better text flow */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    pointer-events: none;
+    z-index: 2147483647;
+}
+/* Arrow for the bubble */
+#frog-speech-bubble::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    right: 20px;
+    border-width: 10px 10px 0;
+    border-style: solid;
+    border-color: white transparent transparent;
+}
+
+/* Showing the bubble */
+#frog-speech-bubble.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* The "Soft Glow" for the Alert state */
+.frog-glow {
+    filter: drop-shadow(0 0 12px #ffb7d5) !important;
+}
