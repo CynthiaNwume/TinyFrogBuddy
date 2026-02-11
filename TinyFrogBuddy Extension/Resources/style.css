@@ -6,7 +6,7 @@
     opacity: 0.7; /* Slightly see-through by default */
     transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     filter: drop-shadow(0px 4px 10px rgba(0,0,0,0.1));}
-    pointer-events: all; /* Change this to 'all' so he can feel your mouse */
+    pointer-events: all;
 
 #frog-buddy-container:hover {
     opacity: 1.0; /* Becomes solid when you hover over him */
@@ -23,8 +23,6 @@
     position: absolute;
     bottom: 120px; /* Increased from 90px to 120px so it sits above the taller frog */
     right: 10px;    /* Slightly centered over the frog */
-    
-    /* Elegant styling remains the same */
     background: white;
     border: 2px solid #ffb7d5;
     border-radius: 15px;
